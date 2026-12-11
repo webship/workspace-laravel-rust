@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site,",
+  "\"` runs one of the app's commands in it,",
+  "` says what the app is; `--run \"",
+  "` sets up webship-js with the Rust step pack; `--run` runs the suite.",
+  "`--no-test-app` leaves the app as the installer makes it), in containers like every other project: on DDEV, at https://",
+  "`bash cmd-laravel-rust-project.sh",
+  "`bash cmd-tools-laravel-rust-cli.sh",
+  "`bash cmd-tools-testing.sh"
+]

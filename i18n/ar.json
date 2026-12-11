@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site,": ".ddev.site،",
+  "\"` runs one of the app's commands in it,": "\"` يشغّل أحد أوامر التطبيق فيه،",
+  "` says what the app is; `--run \"": "` يبيّن ماهية التطبيق؛ و`--run \"",
+  "` sets up webship-js with the Rust step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Rust؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`--no-test-app` leaves the app as the installer makes it), in containers like every other project: on DDEV, at https://": "`--no-test-app` يترك التطبيق كما يُنشئه المثبّت)، في حاويات مثل كل مشروع آخر: على DDEV، على https://",
+  "`bash cmd-laravel-rust-project.sh": "`bash cmd-laravel-rust-project.sh",
+  "`bash cmd-tools-laravel-rust-cli.sh": "`bash cmd-tools-laravel-rust-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Laravel Rust": "Laravel Rust"
+}
